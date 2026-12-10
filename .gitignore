@@ -1,0 +1,11 @@
+data/
+inputs/
+out/
+improved/inputs/
+improved/out/
+*.csv
+*.tsv
+*.zip
+*.parquet
+*.pdf
+*.png
